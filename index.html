@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#526b56"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>EVOLUTION — Chaque jour, un pas de plus</title>
+  <link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero-top"><div class="brand-mark">△</div><button class="settings" aria-label="Paramètres" id="settingsBtn">⚙</button></div>
+      <div class="brand">EVOLUTION</div><div class="tagline">Chaque jour, un pas de plus.</div>
+      <div class="day-card glass"><div class="day-line"><span>▦</span><strong id="todayLabel">Ma journée</strong><b id="dailyScore">0 / 0</b></div><div class="track"><i id="dailyBar"></i></div></div>
+    </header>
+    <main id="view" class="content"></main>
+    <nav class="bottom-nav" aria-label="Navigation">
+      <button data-tab="home" class="active"><span>⌂</span>Accueil</button>
+      <button data-tab="stats"><span>▥</span>Statistiques</button>
+      <button data-tab="sport"><span>✣</span>Sport</button>
+      <button data-tab="calendar"><span>▦</span>Calendrier</button>
+      <button data-tab="goals"><span>🏆</span>Objectifs</button>
+    </nav>
+  </div>
+  <dialog id="settingsDialog"><form method="dialog"><h2>Mes objectifs quotidiens</h2><label>Objectif de pas<input id="setSteps" type="number" min="0"></label><label>Calories à consommer (kcal)<input id="setEat" type="number" min="0"></label><label>Calories à dépenser (kcal)<input id="setBurn" type="number" min="0"></label><menu><button class="btn ghost">Fermer</button><button class="btn" id="saveSettings">Enregistrer</button></menu></form></dialog>
+  <script src="app.js"></script>
+</body></html>
